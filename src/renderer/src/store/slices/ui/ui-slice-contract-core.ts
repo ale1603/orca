@@ -143,6 +143,7 @@ export type UiViewHistory =
   | 'plugins'
   | 'artifacts'
   | 'mobile'
+  | 'opensalud' // opensalud:core
 
 export type DiffNotesSendMenuOpenRequest = {
   worktreeId: string

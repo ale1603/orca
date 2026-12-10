@@ -33,7 +33,9 @@ const CLOSE_PAGE: Record<Exclude<UISlice['activeView'], 'terminal'>, keyof PageC
   activity: 'closeActivityPage',
   space: 'closeSpacePage',
   mobile: 'closeMobilePage',
-  plugins: 'closePluginsPage'
+  plugins: 'closePluginsPage',
+  // opensalud:core — OpenSalud has no close action of its own; leaving it resumes the view before Space.
+  opensalud: 'closeSpacePage'
 }
 
 /** Nearest earlier entry that is a live workspace (folder workspaces included), never a page view. */

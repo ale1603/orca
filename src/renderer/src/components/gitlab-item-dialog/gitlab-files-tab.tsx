@@ -5,6 +5,7 @@ import { useTranslate } from '@/i18n/use-translate'
 import { hasBoundedCommentBodyText } from '@/lib/source-control/review/comments/comment-body-submit-state'
 import type { GitLabWorkItem } from '../../../../shared/gitlab/gitlab-types'
 import type { GitLabItemDialogState } from './use-gitlab-item-dialog-state'
+import { OpenSaludFilesTab, canReviewInOrca } from '@/opensalud/review/OpenSaludFilesTab' // opensalud:core
 import type { GitLabReviewActions } from './use-gitlab-review-actions'
 
 type Props = {
@@ -17,6 +18,10 @@ export function GitLabFilesTab({ item, state, reviewActions }: Props) {
   const t = useTranslate()
   if (item.type !== 'mr') {
     return null
+  }
+  if (canReviewInOrca(item)) {
+    // opensalud:core
+    return <OpenSaludFilesTab item={item} state={state} />
   }
   const {
     details,

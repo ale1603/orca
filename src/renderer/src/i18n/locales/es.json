@@ -20728,6 +20728,457 @@
         "title": "Orca rechazó este navegador",
         "retry": "Intentar de nuevo"
       }
+    },
+    "opensalud": {
+      "pruebas": {
+        "OpenSaludPruebasPage": {
+          "23797eeaf9": "La última recarga falló; se muestran datos antiguos",
+          "de271c7b76": "Actualizado",
+          "0c9515da0b": "Actualizar",
+          "e6588974fc": "Necesitan tu acción",
+          "137b302a8b": "En curso",
+          "6c47a0bcae": "Con error",
+          "1d32581f61": "Cargando",
+          "ddedac1dbb": "No se pudieron cargar las tareas",
+          "9e0142b90a": "Reintentar",
+          "f50efc80d3": "La lista puede estar incompleta: una consulta alcanzó su límite de páginas",
+          "d337948921": "No hay tareas por probar",
+          "37f01d2248": "Ninguna tarea con esas etiquetas",
+          "8274b41c19": "No se pudo actualizar",
+          "e225db6e3a": "Mis pruebas",
+          "be0cea1a0f": "Lista para mergear",
+          "ad62d62f17": "Esperando",
+          "2e21867769": "En pruebas"
+        },
+        "PruebasConfirmDialog": {
+          "79170f436b": "¿Mergear esta tarea?",
+          "31f8eb62d6": "¿Devolver esta tarea?",
+          "3c978f525a": "¿Validar sin pasar por dev?",
+          "39618d7f28": "Mergea las MRs de la epic, primero los back-ends. Exige Maintainer en todos los proyectos y no es atómico.",
+          "acc222acc2": "La MR no se probó en dev. Solo un Maintainer puede hacerlo y queda registrado.",
+          "5c20df065a": "Motivo (opcional)",
+          "63c954eaaa": "Cancelar",
+          "5f5d87b54e": "Confirmar",
+          "a1a7cfc0d6": "La epic vuelve para corregir, se revocan las aprobaciones y sus MRs pasan a Draft."
+        },
+        "PruebasMrRow": {
+          "30b90a15ac": "Draft",
+          "6bcbf8bdd5": "Conflicto",
+          "b241f28f12": "Probar",
+          "9ec94e1fe4": "Dev",
+          "e5b6a89747": "Validar",
+          "1df28dacbb": "Fuera del flujo",
+          "592fcb5c8c": "Más acciones"
+        },
+        "PruebasSetup": {
+          "f103f30e1e": "Configuración no válida",
+          "fcb2f375be": "No se pudo guardar el host",
+          "58eb6f98a1": "Configuración del flujo de pruebas",
+          "67b3b5a8c2": "Host de GitLab",
+          "bc3508499c": "Pega el JSON de tu flujo de pruebas: proyectos, etiquetas y nombres de jobs.",
+          "d7875d6e39": "Escribe el host de tu GitLab, por ejemplo gitlab.example.com",
+          "10434daba7": "Guardar",
+          "c5a3da7c4a": "Configuración de entornos",
+          "09fa5dc34d": "Pega el JSON de tus entornos: grupo, proyectos y rutas de sonda.",
+          "973fc4d2c0": "Ejemplo"
+        },
+        "PruebasTaskCard": {
+          "7a9bb269e7": "La acción falló",
+          "22b487ca16": "Hecho",
+          "f11e1fadf9": "Pipeline creado",
+          "a89ed9b455": "Ya hay una ronda abierta",
+          "037c173a41": "Ver",
+          "a46a01dee1": "Más acciones",
+          "0b27175db5": "Reintentar",
+          "bf25a56565": "Lanzar",
+          "41b058fdd7": "Nuevo pipeline",
+          "a6ca7b20fd": "Ver pipeline",
+          "64490ee93a": "Abrir en GitLab",
+          "91a580643f": "Por qué falló",
+          "d2e64b4bfb": "Merge requests",
+          "6fd3bfcb54": "Ver log de",
+          "66537718ee": "Ninguna MR cita esta epic todavía"
+        },
+        "use": {
+          "pruebas": {
+            "text": {
+              "ac2f2c3fd0": "Lista para probar",
+              "c9fd651cfa": "Lista para validar",
+              "d42204b64c": "Lista para mergear",
+              "e9664ccc75": "Sin pipeline",
+              "f86ebb34cb": "En dev",
+              "064c7c785a": "Probando",
+              "c7eccfe788": "Validando",
+              "dd130c87b8": "Mergeando",
+              "354c70cfef": "Desplegando",
+              "cd243b0651": "Mergeada",
+              "6bfcdc733b": "Sin MRs abiertas",
+              "abf0b804b0": "Sin estado",
+              "c7b1d062bd": "Prueba fallida",
+              "9dbb29d3a4": "Validación fallida",
+              "850ffe7f3c": "Merge fallido",
+              "7f65a3d408": "Despliegue fallido",
+              "d813bec071": "Cancelada",
+              "5f4a4488ab": "Probar",
+              "f5b6781194": "Validar",
+              "8f6d1a9b1d": "Mergear",
+              "0bc66c598b": "Reintentar",
+              "bb6fc933f8": "Nuevo pipeline",
+              "f7065b253d": "Lanzar pipeline",
+              "bcbca4f45b": "Abrir MR",
+              "4942f50f68": "Hotfix",
+              "9a19e146a5": "Epic",
+              "b23c171c8e": "Issue",
+              "1ffc6f5d5a": "MR",
+              "acaf338389": "Devuelta",
+              "24afc6ed16": "Draft",
+              "d46c209854": "Esperando: MR en borrador",
+              "b8e55f8511": "En pruebas"
+            }
+          },
+          "pending": {
+            "announce": {
+              "c063bc138c": "Hay una tarea lista para probar"
+            }
+          }
+        },
+        "LabelFilter": {
+          "35c2599b4f": "Etiquetas",
+          "61433305cf": "Buscar etiquetas",
+          "100e36aa28": "Quitar filtro"
+        }
+      },
+      "entornos": {
+        "OpenSaludEntornosPage": {
+          "2f41b253fc": "Actualizado",
+          "55298cc57c": "Actualizar",
+          "6d11c1f618": "No se pudieron cargar los entornos",
+          "1627c0f0ae": "Reintentar",
+          "200f527115": "Selecciona al menos un proyecto",
+          "776b50f373": "Recargar proyecto",
+          "8828d5e957": "Sin entornos",
+          "a34c6001d6": "No se pudieron cargar los proyectos"
+        },
+        "ProjectPicker": {
+          "253c2ff7b4": "Proyectos",
+          "1e5ded4058": "Buscar proyectos"
+        },
+        "use": {
+          "entornos": {
+            "text": {
+              "669061e470": "sin MR abierta",
+              "0f98ce1b10": "MR fusionada",
+              "3a2d258dad": "MR cerrada",
+              "96646e40e3": "MR en Draft",
+              "5efaf69649": "MR sin pipeline",
+              "baa3dceb3a": "validada por QA",
+              "d5afe06741": "pendiente de QA",
+              "64c965e235": "Sin despliegues",
+              "f3a98003c1": "Desplegado hace mucho",
+              "3d3b05fb3d": "Desplegado",
+              "6acb2e181b": "Último intento fallido",
+              "bcfed63487": "Desplegando ahora",
+              "8c2ee9135d": "Dev ocupado",
+              "e2fb8ca2b4": "Dev libre",
+              "95d30ccc95": "Responde",
+              "412a57eb30": "Sin verificar",
+              "b361544f95": "Caído",
+              "aec78e4e16": "Estado HTTP",
+              "603a28ae0a": "No aparece el texto esperado",
+              "de781b9911": "Responde HTML sin script que comprobar; configura una ruta de sonda",
+              "4b50109ff8": "El bundle carga",
+              "a65d797bdb": "El bundle no carga",
+              "b70c020366": "Sin respuesta (timeout de 8 s)",
+              "84b0ae6a3c": "Desarrollo",
+              "6b09e9df28": "Pruebas",
+              "24e265b9ef": "Staging",
+              "3cd2753293": "Producción",
+              "1ac76846de": "Otros",
+              "bdad03d100": "por",
+              "79ccccabb9": "mismo despliegue que",
+              "a6ee79b109": "Último despliegue correcto",
+              "8478f392b9": "La MR tiene un pipeline más nuevo",
+              "370a549cc5": "Tag {{ref}} publicada, esperando ▶",
+              "f7db9056f5": "Pruebas / staging",
+              "e28000993d": "Producción ES",
+              "be40a5be8d": "Producción MX",
+              "6af19f78f0": "La MR tiene un commit más nuevo"
+            }
+          }
+        }
+      },
+      "mrs": {
+        "OpenSaludMrsPage": {
+          "b6e877cef7": "Actualizar",
+          "e4a808d2cd": "Mis MRs",
+          "966687fb82": "Revisión de código",
+          "d513266b62": "No se pudieron cargar las MRs",
+          "0d37edf8a9": "La lista puede estar incompleta: una consulta alcanzó su límite de páginas"
+        },
+        "OpenSaludSheetSize": {
+          "5f0c1e7a21": "Mostrar como panel lateral",
+          "c2d94b8e03": "Ampliar al centro"
+        },
+        "OpenSaludApproveButton": {
+          "84295e28cf": "Aprobar",
+          "ac5c67cc15": "Retirar aprobación",
+          "024bd54254": "Aprobada",
+          "5bc4de6b35": "Aprobación retirada"
+        },
+        "review": {
+          "launch": {
+            "71638f958d": "Review lanzada en un workspace nuevo",
+            "1ee736bd2c": "No se pudo lanzar la review sola; termínala en el compositor"
+          }
+        },
+        "use": {
+          "mr": {
+            "edit": {
+              "001d7ca53b": "No es la URL de una MR",
+              "d6b2275429": "Pasada a borrador",
+              "0caebe9008": "Marcada como lista para revisar",
+              "683f1caf1d": "Marcadas como listas para revisar: {{done}}",
+              "2da6b9540d": "Hechas: {{done}}; fallidas: {{failed}}. {{message}}",
+              "2b64fa6ed7": "Has dejado de revisar",
+              "c98d6c7c16": "Eres el revisor"
+            }
+          }
+        },
+        "OpenSaludMrActions": {
+          "3e02dd565c": "Marcada como lista",
+          "b65209743f": "Pasada a borrador",
+          "82ad61589a": "Marcar como lista",
+          "a17e827601": "Pasar a borrador",
+          "d41fff77b3": "Asignación quitada",
+          "c28eef64d5": "Asignada a ti",
+          "c0155a5790": "Quitarme",
+          "fc534b97fe": "Asignarme",
+          "3023e62da1": "Reintentar leer el estado de la MR"
+        },
+        "ReviewTaskGroup": {
+          "1af1654d7a": "aprobadas",
+          "9b06d60c59": "más en esta tarea"
+        },
+        "ReviewMrRow": {
+          "a528ce83b3": "Abrir en el navegador",
+          "76e4ec3712": "Borrador",
+          "ce4ce7ba70": "Revisor",
+          "3b2aa06aca": "Aprobada por",
+          "0c35a79da2": "Probar sin pulsar",
+          "0495eb4b8f": "En dev",
+          "314f8bf847": "Dev falló",
+          "b8bbf210d9": "Validada",
+          "9ae33286ad": "Sin pipeline"
+        },
+        "MyMrsView": {
+          "47d8d5ba4c": "No tienes MRs abiertas",
+          "f73f12acb8": "Marcar todas listas",
+          "c7146bb1d4": "Borrador",
+          "2b09506569": "Lista para revisar",
+          "add5d73497": "Marcar lista",
+          "69bc6c11bd": "Volver a borrador"
+        },
+        "CodeReviewView": {
+          "b193d8711c": "Sin revisor",
+          "b37de0a1bf": "En revisión",
+          "cfddc69f8c": "La estás revisando",
+          "1905dc48ca": "Aprobada",
+          "e3eb366fcf": "Aprobada por ti",
+          "9b4d5280d9": "Todas",
+          "f553070e74": "Mías por revisar",
+          "d407b2b1b7": "Aprobadas por mí",
+          "975842a278": "No hay MRs por revisar",
+          "1d80587f8c": "Review con IA",
+          "bfd2f1d2cd": "Asignarme",
+          "1a66aacb13": "Soltar",
+          "fbcf407ae2": "Confirmar: quitárselo a",
+          "f832152302": "Tomar",
+          "844e25cff3": "Revisar yo"
+        }
+      },
+      "use": {
+        "confirmed": {
+          "action": {
+            "8296568855": "Cancelar",
+            "79d5ed55ab": "Confirmar"
+          }
+        }
+      },
+      "pipelines": {
+        "JobTraceDialog": {
+          "e55912d50b": "Traza del job",
+          "4ded3199a9": "Cargando…",
+          "8c80fc3d4e": "Traza vacía"
+        },
+        "PipelineJobs": {
+          "3ef12f15d8": "¿Ejecutar este job?",
+          "3998b43172": "Job lanzado",
+          "ee27cd9d36": "¿Reintentar este job?",
+          "db4f34c473": "Job reintentado",
+          "8a80771cd6": "¿Cancelar este job?",
+          "a65873127c": "Job cancelado",
+          "30e8af5505": "Se ejecuta con tus permisos de GitLab.",
+          "c4a991333f": "No se pudieron leer los jobs",
+          "a5f50150eb": "Sin jobs",
+          "c22edd1077": "Ejecutar",
+          "3e2561b8ee": "Reintentar",
+          "49dd750b69": "Cancelar",
+          "c12f629f9b": "Traza",
+          "91184c5a61": "Abrir en el navegador",
+          "3d05f4c3d3": "Esperando",
+          "54013ecab6": "Puertas"
+        },
+        "PipelineRowCard": {
+          "4dfc688123": "¿Reintentar los jobs fallidos de este pipeline?",
+          "5d6e96d4bb": "¿Cancelar este pipeline?",
+          "8b21299143": "Pipeline reintentado",
+          "39492566d3": "Pipeline cancelado",
+          "c83dfd5182": "Reintentar fallidos",
+          "1177a06696": "Cancelar pipeline",
+          "d0e1793977": "Abrir en el navegador"
+        },
+        "OpenSaludPipelinesPage": {
+          "e9c23254e5": "Todos",
+          "45ad5ac4ee": "Ramas",
+          "baaf2780f0": "Tags",
+          "42bd439873": "Proyecto",
+          "81fea3d8d0": "Filtrar por rama o tag",
+          "3671b236da": "Actualizar",
+          "60954d79fd": "No se pudieron leer los pipelines",
+          "7497926cdf": "Cargando…",
+          "3decd32445": "Configura primero el host de GitLab y los proyectos de Entornos",
+          "75b058bc7a": "No hay pipelines",
+          "5bb73c0352": "MRs"
+        },
+        "GateStepper": {
+          "bd68076a90": "Puertas",
+          "bf8eea2b6f": "Esperando"
+        }
+      },
+      "releases": {
+        "ReleaseProjectCard": {
+          "bcc10f6fbf": "¿Publicar una nueva tag?",
+          "06b2287ada": "Crea la tag sobre este commit. Desplegar a producción es un paso aparte.",
+          "85d35d0e4a": "Publicación lanzada",
+          "60ef0e8ec8": "Sin tags",
+          "b0f2c43085": "Actualizar",
+          "b4ca9454d0": "No se pudo leer el estado de la release",
+          "bc207e4728": "Pendiente desde la última tag",
+          "c22c45d476": "Listos para publicar",
+          "fc6c1ab8bd": "Publicar",
+          "ef262c099c": "Jobs de producción",
+          "1f0c5e4066": "Producción",
+          "3f26d91b05": "Pendientes",
+          "7f55fdff7c": "Al día",
+          "adf9b8297f": "Publicando…",
+          "3a469e8d20": "Este commit no es el último: publicarlo arrastra los anteriores y deja pendientes los posteriores.",
+          "12d28bfdf0": "No se leyeron los jobs manuales más antiguos: puede faltar algún botón"
+        },
+        "OpenSaludReleasesPage": {
+          "39b597e1ea": "Configura primero el host de GitLab y los proyectos de Entornos",
+          "d527c1ef34": "Añade primero un bloque releases válido a opensalud.json (publishJob es obligatorio)",
+          "b42d1e8d2a": "Recargar"
+        },
+        "ProductionJobs": {
+          "a6d3cf20eb": "Producción",
+          "08518cefdf": "Nada pendiente en producción",
+          "235854a9aa": "Job lanzado",
+          "e25353d1aa": "Se ejecuta con tus permisos de GitLab.",
+          "9ef1e46b8e": "No se pudieron leer los jobs de la tag"
+        }
+      },
+      "tareas": {
+        "TaskDialog": {
+          "5432c21d2b": "Comentario enviado",
+          "040f663c31": "No se pudo leer la issue",
+          "e79123b5ac": "Sin descripción",
+          "b789aff8ed": "Aún no hay comentarios",
+          "ef93715253": "Escribe un comentario",
+          "941148e4bd": "Abrir en el navegador",
+          "6ac2e58b5c": "Comentar",
+          "10577dea33": "Abierta",
+          "a28888b2ff": "Cerrada",
+          "5a9720ada5": "Recargar"
+        },
+        "TaskRows": {
+          "bc05885b86": "Abrir en el navegador",
+          "e1e774534b": "Marcar como hecha",
+          "04e25bccd1": "Mencionado",
+          "2580285b00": "Mencionado directamente",
+          "2fae766d4e": "Sin épica",
+          "5ab95dfd26": "Expandir o contraer la épica"
+        },
+        "OpenSaludTareasPage": {
+          "c6fe45c308": "Marcada como hecha",
+          "412d90e8f1": "Asignadas",
+          "f100851896": "Menciones",
+          "f992a95f94": "Actualizar",
+          "591e73a4cf": "No se pudieron leer tus tareas",
+          "a835bedd61": "Configura primero el host de GitLab",
+          "ddffcf8619": "No tienes nada asignado",
+          "b4e956dad3": "No hay menciones pendientes",
+          "a2465925ad": "La lista se cortó en 500 entradas",
+          "5473d2ca7d": "No se pudieron leer las épicas, así que la lista no está agrupada",
+          "2b5f7241d0": "Ninguna tarea coincide con los filtros",
+          "17f1e6895b": "La lista puede estar incompleta: una consulta alcanzó su límite de páginas"
+        },
+        "TaskFilters": {
+          "0bf45d9b7b": "Buscar tareas",
+          "497fe75f1a": "Quitar filtros",
+          "b97eac5348": "Filtrar por etiqueta"
+        }
+      },
+      "review": {
+        "ReviewComposer": {
+          "6ede6343ea": "Escribe un comentario",
+          "3e636dd14f": "Cancelar"
+        },
+        "DraftView": {
+          "ff89568b92": "Borrador",
+          "7d8ef2943d": "Desactualizado",
+          "229870c530": "Editar",
+          "8efc5e4d92": "Borrar",
+          "ee7f49ac0e": "Guardar"
+        },
+        "ReviewFile": {
+          "4b8abeb5d0": "Contenido del diff no disponible.",
+          "28e7ac696d": "Comentar la línea",
+          "c3e7dcd97b": "Añadir a la revisión"
+        },
+        "OpenSaludFilesTab": {
+          "f7bf9abd7d": "No hay referencias del diff para comentar en líneas.",
+          "fd05866375": "Añadido a la revisión",
+          "07ec51c692": "Borrador actualizado",
+          "f7e3c94e58": "¿Borrar este comentario en borrador?",
+          "f878afbf86": "Borrador borrado",
+          "2682f4752c": "¿Publicar la revisión?",
+          "a824812d89": "Tus comentarios en borrador pasan a ser visibles para todos y avisan a quienes participan en esta MR.",
+          "5489c9d996": "Revisión publicada",
+          "e5a885062a": "Revisión pendiente",
+          "b0d553add0": "comentarios en borrador",
+          "c8a11dc875": "Actualizar",
+          "bbaa6b019f": "Comentario general",
+          "4cab7bb4c2": "Publicar revisión",
+          "9229e51d8d": "No se pudieron leer los borradores",
+          "88adfa570d": "Añadir a la revisión",
+          "7b63d65bd8": "Comentarios sin línea visible",
+          "58782b4ae3": "Sin ficheros cambiados.",
+          "92732c97ed": "El diff cambió desde que se abrió la caja de comentario.",
+          "62a27a0430": "No hay comentarios en borrador para publicar.",
+          "bef106a24c": "Para comentar hace falta configurar el host de GitLab de OpenSalud y que sea el de esta MR."
+        }
+      },
+      "LoadPrompt": {
+        "8d45148444": "Aún sin cargar",
+        "4b80ea2758": "Cargar"
+      },
+      "SectionShell": {
+        "a51411d59f": "Actualizado {{when}}",
+        "5503182670": "{{used}}/{{limit}} llamadas en el último minuto",
+        "dd0b8cdb0d": "Recargar",
+        "6a9ed8d1f4": "Cargando…",
+        "789f14fe14": "Nada que mostrar"
+      }
     }
   },
   "components": {

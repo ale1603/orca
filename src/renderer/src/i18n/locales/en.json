@@ -21555,6 +21555,457 @@
         "title": "Orca refused this browser",
         "retry": "Try again"
       }
+    },
+    "opensalud": {
+      "pruebas": {
+        "OpenSaludPruebasPage": {
+          "23797eeaf9": "The last refresh failed; showing older data",
+          "de271c7b76": "Updated",
+          "0c9515da0b": "Refresh",
+          "e6588974fc": "Needs your action",
+          "137b302a8b": "In progress",
+          "6c47a0bcae": "With errors",
+          "1d32581f61": "Loading",
+          "ddedac1dbb": "Could not load tasks",
+          "9e0142b90a": "Retry",
+          "f50efc80d3": "The list may be incomplete: a query hit its page limit",
+          "d337948921": "No tasks to test",
+          "37f01d2248": "No tasks match the selected labels",
+          "8274b41c19": "Could not refresh",
+          "e225db6e3a": "My tests",
+          "be0cea1a0f": "Ready to merge",
+          "ad62d62f17": "Waiting",
+          "2e21867769": "In pruebas"
+        },
+        "PruebasConfirmDialog": {
+          "79170f436b": "Merge this task?",
+          "31f8eb62d6": "Return this task?",
+          "3c978f525a": "Validate without going through dev?",
+          "39618d7f28": "Merges the MRs of the epic, back ends first. It needs Maintainer in all projects and is not atomic.",
+          "acc222acc2": "The MR was not tested on dev. Only a Maintainer can do this and it is logged.",
+          "5c20df065a": "Reason (optional)",
+          "63c954eaaa": "Cancel",
+          "5f5d87b54e": "Confirm",
+          "a1a7cfc0d6": "The epic goes back for fixes, approvals are revoked and its MRs go to Draft."
+        },
+        "PruebasMrRow": {
+          "30b90a15ac": "Draft",
+          "6bcbf8bdd5": "Conflict",
+          "b241f28f12": "Test",
+          "9ec94e1fe4": "Dev",
+          "e5b6a89747": "Validate",
+          "1df28dacbb": "Outside the flow",
+          "592fcb5c8c": "More actions"
+        },
+        "PruebasSetup": {
+          "f103f30e1e": "Invalid configuration",
+          "fcb2f375be": "Could not save the host",
+          "58eb6f98a1": "Testing flow configuration",
+          "67b3b5a8c2": "GitLab host",
+          "bc3508499c": "Paste the JSON of your testing flow: projects, labels and job names.",
+          "d7875d6e39": "Enter the hostname of your GitLab, for example gitlab.example.com",
+          "10434daba7": "Save",
+          "c5a3da7c4a": "Environments configuration",
+          "09fa5dc34d": "Paste the JSON of your environments: group, projects and probe paths.",
+          "973fc4d2c0": "Example"
+        },
+        "PruebasTaskCard": {
+          "7a9bb269e7": "Action failed",
+          "22b487ca16": "Done",
+          "f11e1fadf9": "New pipeline created",
+          "a89ed9b455": "A round is already open",
+          "037c173a41": "View",
+          "a46a01dee1": "More actions",
+          "0b27175db5": "Retry",
+          "bf25a56565": "Run",
+          "41b058fdd7": "New pipeline",
+          "a6ca7b20fd": "View pipeline",
+          "64490ee93a": "Open in GitLab",
+          "91a580643f": "Why it failed",
+          "d2e64b4bfb": "Merge requests",
+          "6fd3bfcb54": "View log of",
+          "66537718ee": "No MR cites this epic yet"
+        },
+        "use": {
+          "pruebas": {
+            "text": {
+              "ac2f2c3fd0": "Ready to test",
+              "c9fd651cfa": "Ready to validate",
+              "d42204b64c": "Ready to merge",
+              "e9664ccc75": "No pipeline",
+              "f86ebb34cb": "On dev",
+              "064c7c785a": "Testing",
+              "c7eccfe788": "Validating",
+              "dd130c87b8": "Merging",
+              "354c70cfef": "Deploying",
+              "cd243b0651": "Merged",
+              "6bfcdc733b": "No open MRs",
+              "abf0b804b0": "No status",
+              "c7b1d062bd": "Testing failed",
+              "9dbb29d3a4": "Validation failed",
+              "850ffe7f3c": "Merge failed",
+              "7f65a3d408": "Deploy failed",
+              "d813bec071": "Canceled",
+              "5f4a4488ab": "Test",
+              "f5b6781194": "Validate",
+              "8f6d1a9b1d": "Merge",
+              "0bc66c598b": "Retry",
+              "bb6fc933f8": "New pipeline",
+              "f7065b253d": "Run pipeline",
+              "bcbca4f45b": "Open MR",
+              "4942f50f68": "Hotfix",
+              "9a19e146a5": "Epic",
+              "b23c171c8e": "Issue",
+              "1ffc6f5d5a": "MR",
+              "acaf338389": "Returned",
+              "24afc6ed16": "Draft",
+              "d46c209854": "Waiting: MR in draft",
+              "b8e55f8511": "In pruebas"
+            }
+          },
+          "pending": {
+            "announce": {
+              "c063bc138c": "A task is ready to test"
+            }
+          }
+        },
+        "LabelFilter": {
+          "35c2599b4f": "Labels",
+          "61433305cf": "Search labels",
+          "100e36aa28": "Clear filter"
+        }
+      },
+      "entornos": {
+        "OpenSaludEntornosPage": {
+          "2f41b253fc": "Updated",
+          "55298cc57c": "Refresh",
+          "6d11c1f618": "Could not load environments",
+          "1627c0f0ae": "Retry",
+          "200f527115": "Select at least one project",
+          "776b50f373": "Reload project",
+          "8828d5e957": "No environments",
+          "a34c6001d6": "Could not load projects"
+        },
+        "ProjectPicker": {
+          "253c2ff7b4": "Projects",
+          "1e5ded4058": "Search projects"
+        },
+        "use": {
+          "entornos": {
+            "text": {
+              "669061e470": "no open MR",
+              "0f98ce1b10": "MR merged",
+              "3a2d258dad": "MR closed",
+              "96646e40e3": "MR in Draft",
+              "5efaf69649": "MR without pipeline",
+              "baa3dceb3a": "validated by QA",
+              "d5afe06741": "waiting for QA",
+              "64c965e235": "No deployments",
+              "f3a98003c1": "Deployed long ago",
+              "3d3b05fb3d": "Deployed",
+              "6acb2e181b": "Last attempt failed",
+              "bcfed63487": "Deploying now",
+              "8c2ee9135d": "Dev busy",
+              "e2fb8ca2b4": "Dev free",
+              "95d30ccc95": "Responds",
+              "412a57eb30": "Not verified",
+              "b361544f95": "Down",
+              "aec78e4e16": "HTTP status",
+              "603a28ae0a": "Expected text not found",
+              "de781b9911": "Answers HTML with no script to check; set a probe path",
+              "4b50109ff8": "Bundle loads",
+              "a65d797bdb": "Bundle does not load",
+              "b70c020366": "No response (8 s timeout)",
+              "84b0ae6a3c": "Development",
+              "6b09e9df28": "Test environments",
+              "24e265b9ef": "Staging",
+              "3cd2753293": "Production",
+              "1ac76846de": "Other",
+              "bdad03d100": "by",
+              "79ccccabb9": "same deployment as",
+              "a6ee79b109": "Last good deployment",
+              "8478f392b9": "MR has a newer pipeline",
+              "370a549cc5": "Tag {{ref}} published, waiting for ▶",
+              "f7db9056f5": "Testing / staging",
+              "e28000993d": "Production ES",
+              "be40a5be8d": "Production MX",
+              "6af19f78f0": "MR has a newer commit"
+            }
+          }
+        }
+      },
+      "mrs": {
+        "OpenSaludMrsPage": {
+          "b6e877cef7": "Refresh",
+          "e4a808d2cd": "My MRs",
+          "966687fb82": "Code review",
+          "d513266b62": "Could not load the merge requests",
+          "0d37edf8a9": "The list may be incomplete: a query hit its page limit"
+        },
+        "OpenSaludSheetSize": {
+          "5f0c1e7a21": "Show as side panel",
+          "c2d94b8e03": "Expand to center"
+        },
+        "OpenSaludApproveButton": {
+          "84295e28cf": "Approve",
+          "ac5c67cc15": "Revoke approval",
+          "024bd54254": "Approved",
+          "5bc4de6b35": "Approval revoked"
+        },
+        "review": {
+          "launch": {
+            "71638f958d": "Review started in a new workspace",
+            "1ee736bd2c": "Could not start the review automatically; finish it in the composer"
+          }
+        },
+        "use": {
+          "mr": {
+            "edit": {
+              "001d7ca53b": "Not a merge request url",
+              "d6b2275429": "Converted to draft",
+              "0caebe9008": "Marked as ready for review",
+              "683f1caf1d": "Marked as ready for review: {{done}}",
+              "2da6b9540d": "{{done}} done, {{failed}} failed: {{message}}",
+              "2b64fa6ed7": "You stopped reviewing",
+              "c98d6c7c16": "You are the reviewer"
+            }
+          }
+        },
+        "OpenSaludMrActions": {
+          "3e02dd565c": "Marked as ready",
+          "b65209743f": "Converted to draft",
+          "82ad61589a": "Mark as ready",
+          "a17e827601": "Convert to draft",
+          "d41fff77b3": "Unassigned",
+          "c28eef64d5": "Assigned to you",
+          "c0155a5790": "Unassign me",
+          "fc534b97fe": "Assign to me",
+          "3023e62da1": "Retry reading the MR state"
+        },
+        "ReviewTaskGroup": {
+          "1af1654d7a": "approved",
+          "9b06d60c59": "more in this task"
+        },
+        "ReviewMrRow": {
+          "a528ce83b3": "Open in browser",
+          "76e4ec3712": "Draft",
+          "ce4ce7ba70": "Reviewer",
+          "3b2aa06aca": "Approved by",
+          "0c35a79da2": "Test not pressed",
+          "0495eb4b8f": "On dev",
+          "314f8bf847": "Dev failed",
+          "b8bbf210d9": "Validated",
+          "9ae33286ad": "No pipeline"
+        },
+        "MyMrsView": {
+          "47d8d5ba4c": "You have no open merge requests",
+          "f73f12acb8": "Mark all ready",
+          "c7146bb1d4": "Draft",
+          "2b09506569": "Ready for review",
+          "add5d73497": "Mark ready",
+          "69bc6c11bd": "Back to draft"
+        },
+        "CodeReviewView": {
+          "b193d8711c": "No reviewer",
+          "b37de0a1bf": "In review",
+          "cfddc69f8c": "You are reviewing",
+          "1905dc48ca": "Approved",
+          "e3eb366fcf": "Approved by you",
+          "9b4d5280d9": "All",
+          "f553070e74": "Mine to review",
+          "d407b2b1b7": "Approved by me",
+          "975842a278": "No merge requests to review",
+          "1d80587f8c": "Review with AI",
+          "bfd2f1d2cd": "Assign me",
+          "1a66aacb13": "Release",
+          "fbcf407ae2": "Confirm: take from",
+          "f832152302": "Take",
+          "844e25cff3": "Review it myself"
+        }
+      },
+      "use": {
+        "confirmed": {
+          "action": {
+            "8296568855": "Cancel",
+            "79d5ed55ab": "Confirm"
+          }
+        }
+      },
+      "pipelines": {
+        "JobTraceDialog": {
+          "e55912d50b": "Job trace",
+          "4ded3199a9": "Loading…",
+          "8c80fc3d4e": "Empty trace"
+        },
+        "PipelineJobs": {
+          "3ef12f15d8": "Run this job?",
+          "3998b43172": "Job started",
+          "ee27cd9d36": "Retry this job?",
+          "db4f34c473": "Job retried",
+          "8a80771cd6": "Cancel this job?",
+          "a65873127c": "Job canceled",
+          "30e8af5505": "It runs with your GitLab permissions.",
+          "c4a991333f": "Could not read the jobs",
+          "a5f50150eb": "No jobs",
+          "c22edd1077": "Play",
+          "3e2561b8ee": "Retry",
+          "49dd750b69": "Cancel",
+          "c12f629f9b": "Trace",
+          "91184c5a61": "Open in browser",
+          "3d05f4c3d3": "Waiting",
+          "54013ecab6": "Gates"
+        },
+        "PipelineRowCard": {
+          "4dfc688123": "Retry the failed jobs of this pipeline?",
+          "5d6e96d4bb": "Cancel this pipeline?",
+          "8b21299143": "Pipeline retried",
+          "39492566d3": "Pipeline canceled",
+          "c83dfd5182": "Retry failed",
+          "1177a06696": "Cancel pipeline",
+          "d0e1793977": "Open in browser"
+        },
+        "OpenSaludPipelinesPage": {
+          "e9c23254e5": "All",
+          "45ad5ac4ee": "Branches",
+          "baaf2780f0": "Tags",
+          "42bd439873": "Project",
+          "81fea3d8d0": "Filter by branch or tag",
+          "3671b236da": "Refresh",
+          "60954d79fd": "Could not read the pipelines",
+          "7497926cdf": "Loading…",
+          "3decd32445": "Set the GitLab host and the Environments projects first",
+          "75b058bc7a": "No pipelines",
+          "5bb73c0352": "MRs"
+        },
+        "GateStepper": {
+          "bd68076a90": "Gates",
+          "bf8eea2b6f": "Waiting"
+        }
+      },
+      "releases": {
+        "ReleaseProjectCard": {
+          "bcc10f6fbf": "Publish a new tag?",
+          "06b2287ada": "It creates the tag on this commit. Deploying to production is a separate step.",
+          "85d35d0e4a": "Publish job started",
+          "60ef0e8ec8": "No tags",
+          "b0f2c43085": "Refresh",
+          "b4ca9454d0": "Could not read the release state",
+          "bc207e4728": "Pending since the last tag",
+          "c22c45d476": "Ready to publish",
+          "fc6c1ab8bd": "Publish",
+          "ef262c099c": "Production jobs",
+          "1f0c5e4066": "Production",
+          "3f26d91b05": "Pending",
+          "7f55fdff7c": "Up to date",
+          "adf9b8297f": "Publishing…",
+          "3a469e8d20": "This commit is not the newest: publishing it carries the older ones and leaves the newer ones pending.",
+          "12d28bfdf0": "Older manual jobs were not read: some buttons may be missing"
+        },
+        "OpenSaludReleasesPage": {
+          "39b597e1ea": "Set the GitLab host and the Environments projects first",
+          "d527c1ef34": "Add a valid releases block to opensalud.json first (publishJob is required)",
+          "b42d1e8d2a": "Refresh"
+        },
+        "ProductionJobs": {
+          "a6d3cf20eb": "Production",
+          "08518cefdf": "Nothing waiting in production",
+          "235854a9aa": "Job started",
+          "e25353d1aa": "It runs with your GitLab permissions.",
+          "9ef1e46b8e": "Could not read the tag jobs"
+        }
+      },
+      "tareas": {
+        "TaskDialog": {
+          "5432c21d2b": "Comment sent",
+          "040f663c31": "Could not read the issue",
+          "e79123b5ac": "No description",
+          "b789aff8ed": "No comments yet",
+          "ef93715253": "Write a comment",
+          "941148e4bd": "Open in browser",
+          "6ac2e58b5c": "Comment",
+          "10577dea33": "Open",
+          "a28888b2ff": "Closed",
+          "5a9720ada5": "Refresh"
+        },
+        "TaskRows": {
+          "bc05885b86": "Open in browser",
+          "e1e774534b": "Mark as done",
+          "04e25bccd1": "Mentioned",
+          "2580285b00": "Directly addressed",
+          "2fae766d4e": "No epic",
+          "5ab95dfd26": "Expand or collapse epic"
+        },
+        "OpenSaludTareasPage": {
+          "c6fe45c308": "Marked as done",
+          "412d90e8f1": "Assigned",
+          "f100851896": "Mentions",
+          "f992a95f94": "Refresh",
+          "591e73a4cf": "Could not read your tasks",
+          "a835bedd61": "Set the GitLab host first",
+          "ddffcf8619": "Nothing is assigned to you",
+          "b4e956dad3": "No pending mentions",
+          "a2465925ad": "The list was cut at 500 entries",
+          "5473d2ca7d": "Epics could not be read, so the list is not grouped",
+          "2b5f7241d0": "No tasks match the filters",
+          "17f1e6895b": "The list may be incomplete: a query hit its page limit"
+        },
+        "TaskFilters": {
+          "0bf45d9b7b": "Search tasks",
+          "497fe75f1a": "Clear filters",
+          "b97eac5348": "Filter by label"
+        }
+      },
+      "review": {
+        "ReviewComposer": {
+          "6ede6343ea": "Write a comment",
+          "3e636dd14f": "Cancel"
+        },
+        "DraftView": {
+          "ff89568b92": "Draft",
+          "7d8ef2943d": "Outdated",
+          "229870c530": "Edit",
+          "8efc5e4d92": "Delete",
+          "ee7f49ac0e": "Save"
+        },
+        "ReviewFile": {
+          "4b8abeb5d0": "Diff content unavailable.",
+          "28e7ac696d": "Comment on this line",
+          "c3e7dcd97b": "Add to review"
+        },
+        "OpenSaludFilesTab": {
+          "f7bf9abd7d": "MR diff refs are unavailable for inline comments.",
+          "fd05866375": "Added to the review",
+          "07ec51c692": "Draft updated",
+          "f7e3c94e58": "Delete this draft comment?",
+          "f878afbf86": "Draft deleted",
+          "2682f4752c": "Publish the review?",
+          "a824812d89": "Your draft comments become visible to everyone and notify the people on this MR.",
+          "5489c9d996": "Review published",
+          "e5a885062a": "Pending review",
+          "b0d553add0": "draft comments",
+          "c8a11dc875": "Refresh",
+          "bbaa6b019f": "General comment",
+          "4cab7bb4c2": "Publish review",
+          "9229e51d8d": "Could not read the drafts",
+          "88adfa570d": "Add to review",
+          "7b63d65bd8": "Comments without a visible line",
+          "58782b4ae3": "No changed files.",
+          "92732c97ed": "The diff changed since the comment box was opened.",
+          "62a27a0430": "There are no draft comments to publish.",
+          "bef106a24c": "Commenting needs the OpenSalud GitLab host to be set and to be the host of this merge request."
+        }
+      },
+      "LoadPrompt": {
+        "8d45148444": "Not loaded yet",
+        "4b80ea2758": "Load"
+      },
+      "SectionShell": {
+        "a51411d59f": "Updated {{when}}",
+        "5503182670": "{{used}}/{{limit}} calls in the last minute",
+        "dd0b8cdb0d": "Refresh",
+        "6a9ed8d1f4": "Loading…",
+        "789f14fe14": "Nothing to show"
+      }
     }
   },
   "components": {

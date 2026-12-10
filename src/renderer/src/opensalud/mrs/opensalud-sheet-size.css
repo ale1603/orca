@@ -1,0 +1,29 @@
+/* Why: MR dialogs open as a large centered modal instead of Orca's right-hand drawer (see OpenSaludSheetSize.tsx).
+   Plain CSS keyed on a data attribute keeps SheetContent's className untouched: the design-system lint rejects
+   dynamic classes there. Unlayered rules beat Tailwind's layered utilities, so no !important is needed. */
+[data-slot='sheet-content'][data-opensalud-expanded='true'] {
+  inset: 0;
+  margin: auto;
+  height: 92vh;
+  width: min(1400px, 94vw);
+  max-width: none;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgb(0 0 0 / 14%);
+}
+
+.dark [data-slot='sheet-content'][data-opensalud-expanded='true'] {
+  border-color: rgb(255 255 255 / 14%);
+}
+
+/* The drawer slides in from the right; the modal zooms and fades in place instead. */
+[data-slot='sheet-content'][data-opensalud-expanded='true'][data-state='open'] {
+  --tw-enter-translate-x: 0;
+  --tw-enter-scale: 0.95;
+  --tw-enter-opacity: 0;
+}
+
+[data-slot='sheet-content'][data-opensalud-expanded='true'][data-state='closed'] {
+  --tw-exit-translate-x: 0;
+  --tw-exit-scale: 0.95;
+  --tw-exit-opacity: 0;
+}

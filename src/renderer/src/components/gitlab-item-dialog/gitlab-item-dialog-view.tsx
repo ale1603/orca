@@ -25,6 +25,8 @@ import type { GitLabPipelineActions } from './use-gitlab-pipeline-actions'
 import type { GitLabPrimaryActions } from './use-gitlab-primary-actions'
 import type { GitLabReviewActions } from './use-gitlab-review-actions'
 import { openAppHttpLink } from '@/lib/browser/navigation/app-http-link-open'
+import { OpenSaludMrActions } from '@/opensalud/mrs/OpenSaludMrActions' // opensalud:core
+import { OpenSaludSheetToggle, useOpenSaludSheetSize } from '@/opensalud/mrs/OpenSaludSheetSize' // opensalud:core
 
 type Props = {
   item: GitLabWorkItem | null
@@ -56,6 +58,7 @@ export function GitLabItemDialogView({
   const Icon = item?.type === 'mr' ? GitMerge : CircleDot
   const prefix = item?.type === 'mr' ? '!' : '#'
   const isMR = item?.type === 'mr'
+  const sheetSize = useOpenSaludSheetSize(isMR) // opensalud:core
   // Why: details belong to this item (reset on switch) and a reread after a write is newer than the list row.
   const visibleState = details?.item.state ?? item?.state
   const canClose = isMR && visibleState === 'opened'
@@ -72,6 +75,7 @@ export function GitLabItemDialogView({
         side="right"
         showCloseButton={false}
         className="flex w-full flex-col gap-0 p-0 sm:max-w-2xl"
+        data-opensalud-expanded={sheetSize.expanded} // opensalud:core
       >
         <VisuallyHidden.Root>
           <SheetTitle>
@@ -117,6 +121,7 @@ export function GitLabItemDialogView({
                   ) : null}
                 </div>
                 <div className="flex shrink-0 items-center gap-1">
+                  <OpenSaludSheetToggle size={sheetSize} /> {/* opensalud:core */}
                   <Button
                     variant="ghost"
                     size="icon-sm"
@@ -246,6 +251,11 @@ export function GitLabItemDialogView({
                   {t('auto.components.GitLabItemDialog.f2e64d1c20', 'Open in GitLab')}
                 </Button>
                 <div className="flex items-center gap-2">
+                  {
+                    item ? (
+                      <OpenSaludMrActions item={item} details={details} onDone={handleRefresh} />
+                    ) : null /* opensalud:core */
+                  }
                   {onCreateWorkspace ? (
                     <Button variant="outline" size="sm" onClick={() => onCreateWorkspace(item)}>
                       {t('auto.components.GitLabItemDialog.131865e231', 'Create workspace')}
