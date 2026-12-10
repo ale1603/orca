@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup del tablero</title>
+<style>
+body{margin:0;padding:24px;background:#0d0e12;color:#e6e8ee;font:14px/1.5 system-ui,sans-serif}
+h2{margin:0 0 4px;font-size:20px}.subtitle{margin:0 0 18px;color:#8b90a0}
+.section{margin-bottom:22px}
+.mockup{border:1px solid #2f323e;border-radius:12px;overflow:hidden;background:#101116}
+.mockup-header{padding:8px 14px;background:#1b1d24;border-bottom:1px solid #2f323e;font-weight:600;font-size:13px}
+.mockup-body{padding:12px}
+.mockup[data-choice="a"],.mockup[data-choice="ok"]{outline:2px solid #7c8cff}
+.mockup[data-choice="a"] .mockup-header:after,.mockup[data-choice="ok"] .mockup-header:after{content:"  ✔ elegida";color:#4ade80;font-weight:500}
+</style></head><body>
+<style>
+.ob{--bg:#14151a;--col:#1b1d24;--card:#23252f;--line:#2f323e;--tx:#e6e8ee;--mut:#8b90a0;--acc:#7c8cff;--bot:#f5b84b;--ok:#4ade80;--run:#60a5fa;font:12px/1.4 system-ui,sans-serif;color:var(--tx);background:var(--bg);border-radius:10px;padding:12px}
+.ob *{box-sizing:border-box}
+.ob .bar{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.ob .bar h4{margin:0;font-size:14px;color:var(--tx)}
+.ob .sp{flex:1}
+.ob .chip{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:999px;background:#2a2d38;color:var(--mut);font-size:10.5px;white-space:nowrap}
+.ob .chip.bot{background:rgba(245,184,75,.14);color:var(--bot)}
+.ob .chip.ok{background:rgba(74,222,128,.13);color:var(--ok)}
+.ob .chip.run{background:rgba(96,165,250,.14);color:var(--run)}
+.ob .chip.lab{background:rgba(124,140,255,.15);color:#a9b3ff}
+.ob .btn{border:1px solid var(--line);color:var(--tx);padding:3px 9px;border-radius:6px;font-size:11px;white-space:nowrap}
+.ob .btn.pri{background:var(--acc);border-color:var(--acc);color:#0d0e14;font-weight:600}
+.ob .cols{display:flex;gap:8px;overflow-x:auto;align-items:flex-start}
+.ob .col{flex:1;min-width:168px;background:var(--col);border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.ob .ch{display:flex;align-items:center;gap:6px}
+.ob .ch b{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.ob .n{font-size:10.5px;background:var(--bg);border-radius:99px;padding:0 6px;color:var(--mut)}
+.ob .rule{border:1px dashed rgba(245,184,75,.5);border-radius:7px;padding:4px 7px;color:var(--bot);font-size:10.5px;background:rgba(245,184,75,.06)}
+.ob .k{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:5px}
+.ob .k.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.ob .k .t{font-size:12px;font-weight:500}
+.ob .m{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.ob .dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--mut)}
+.ob .dot.ok{background:var(--ok)}.ob .dot.run{background:var(--run)}.ob .dot.wait{background:var(--bot)}
+.ob .st{display:flex;align-items:center;gap:5px;font-size:10.5px;color:var(--mut)}
+.ob .add{color:var(--mut);font-size:11px;padding:2px 4px}
+.ob .side{width:240px;flex:none;background:var(--col);border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.ob .tabs{display:flex;gap:14px;border-bottom:1px solid var(--line);font-size:11px;color:var(--mut)}
+.ob .tabs .on{color:var(--tx);border-bottom:2px solid var(--acc);padding-bottom:4px}
+.ob .qi{display:flex;gap:6px;align-items:center;padding:5px 6px;border-radius:6px;background:var(--card);font-size:11px}
+.ob .lbl{font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.ob .sec{border:1px solid var(--line);border-radius:10px;background:var(--col);margin-bottom:8px;overflow:hidden}
+.ob .sh{display:flex;align-items:center;gap:8px;padding:8px 10px}
+.ob .sh b{font-size:12px}
+.ob .row{display:flex;align-items:center;gap:8px;padding:6px 10px;border-top:1px solid var(--line)}
+.ob .ck{width:13px;height:13px;border:1.5px solid var(--mut);border-radius:50%;flex:none}
+.ob .row .t{flex:1;font-size:12px}
+.ob .note{color:var(--mut);font-size:10.5px;margin-top:8px}
+</style>
+
+<h2>¿Qué estructura general te gusta para el tablero?</h2>
+<p class="subtitle">Las 3 llevan lo mismo (tarjetas de GitLab, columnas tuyas, acciones por columna, cola de bots); cambia dónde vive cada cosa. Datos de ejemplo. Pulsa la que prefieras o dime qué mezclarías.</p>
+
+<div class="section">
+<div class="mockup" data-choice="a">
+<div class="mockup-header">A · Kanban clásico: las reglas viven en la cabecera de cada columna (estilo Trello Butler)</div>
+<div class="mockup-body"><div class="ob">
+  <div class="bar"><h4>Tablero</h4><span class="chip lab">GitLab · epics</span><span class="chip">Solo mías</span><span class="sp"></span><span class="chip run"><i class="dot run"></i> 1 bot en marcha</span><span class="chip bot">1 en cola</span><span class="btn">Importar de GitLab</span><span class="btn pri">+ Tarea</span></div>
+  <div class="cols">
+    <div class="col"><div class="ch"><b>Entrada</b><span class="n">3</span></div>
+      <div class="k"><span class="t">Alcance por sucursal: filtro en resumen</span><div class="m"><span class="chip">epics#389</span><span class="chip lab">companies</span></div></div>
+      <div class="k"><span class="t">PDF informe: pie de página</span><div class="m"><span class="chip">epics#397</span><span class="chip lab">api</span></div></div>
+      <div class="add">+ Añadir</div></div>
+    <div class="col"><div class="ch"><b>Por hacer</b><span class="n">2</span></div>
+      <div class="k"><span class="t">Entornos efímeros: pool Fargate</span><div class="m"><span class="chip">epics#400</span></div></div>
+      <div class="add">+ Añadir</div></div>
+    <div class="col"><div class="ch"><b>En curso</b><span class="n">1</span><span class="sp"></span><span class="chip bot">⚡ 1</span></div>
+      <div class="rule">Al entrar → bot pre-subida</div>
+      <div class="k"><span class="t">Logos Vital365 en emails</span><div class="m"><span class="chip">!1002</span><span class="chip lab">launcher</span></div><div class="st"><i class="dot run"></i> pre-subida revisando…</div></div></div>
+    <div class="col"><div class="ch"><b>QA mío</b><span class="n">2</span><span class="sp"></span><span class="chip bot">⚡ 1</span></div>
+      <div class="rule">Al entrar → bot plan de pruebas</div>
+      <div class="k"><span class="t">Reporte por métrica: orden</span><div class="m"><span class="chip">epics#369</span></div><div class="st"><i class="dot ok"></i> plan listo · 12:41</div></div>
+      <div class="k"><span class="t">Aviso empleados inactivos</span><div class="m"><span class="chip">epics#303</span></div><div class="st"><i class="dot wait"></i> en cola · puesto 1</div></div></div>
+    <div class="col"><div class="ch"><b>Hecho</b><span class="n">4</span><span class="sp"></span><span class="chip bot">⚡ 2</span></div>
+      <div class="rule">Al entrar → cerrar issue · quitar etiqueta QA</div>
+      <div class="k"><span class="t">Fix traducción Mx</span><div class="m"><span class="chip">!1018</span></div><div class="st"><i class="dot ok"></i> issue cerrada</div></div></div>
+  </div>
+  <div class="note">Todo a la vista, pero con muchas columnas con reglas el ancho se llena rápido y la cola no tiene sitio propio.</div>
+</div></div></div>
+</div>
+
+<div class="section">
+<div class="mockup" data-choice="b">
+<div class="mockup-header">B · Kanban + panel lateral: a la derecha, detalle de la tarjeta y la cola de bots</div>
+<div class="mockup-body"><div class="ob">
+  <div class="bar"><h4>Tablero</h4><span class="chip lab">GitLab · epics</span><span class="chip">Solo mías</span><span class="sp"></span><span class="btn">Importar</span><span class="btn pri">+ Tarea</span></div>
+  <div style="display:flex;gap:8px;align-items:flex-start">
+    <div class="cols" style="flex:1">
+      <div class="col"><div class="ch"><b>Entrada</b><span class="n">3</span></div>
+        <div class="k"><span class="t">Alcance por sucursal</span><div class="m"><span class="chip">epics#389</span></div></div>
+        <div class="k"><span class="t">PDF informe: pie</span><div class="m"><span class="chip">epics#397</span></div></div></div>
+      <div class="col"><div class="ch"><b>En curso</b><span class="n">1</span><span class="sp"></span><span class="chip bot">⚡</span></div>
+        <div class="k"><span class="t">Logos Vital365 en emails</span><div class="m"><span class="chip">!1002</span></div><div class="st"><i class="dot run"></i> revisando…</div></div></div>
+      <div class="col"><div class="ch"><b>QA mío</b><span class="n">2</span><span class="sp"></span><span class="chip bot">⚡</span></div>
+        <div class="k sel"><span class="t">Reporte por métrica: orden</span><div class="m"><span class="chip">epics#369</span></div><div class="st"><i class="dot ok"></i> plan listo</div></div>
+        <div class="k"><span class="t">Aviso empleados inactivos</span><div class="m"><span class="chip">epics#303</span></div><div class="st"><i class="dot wait"></i> en cola</div></div></div>
+      <div class="col"><div class="ch"><b>Hecho</b><span class="n">4</span><span class="sp"></span><span class="chip bot">⚡</span></div>
+        <div class="k"><span class="t">Fix traducción Mx</span><div class="m"><span class="chip">!1018</span></div></div></div>
+    </div>
+    <div class="side">
+      <div class="tabs"><span class="on">Tarjeta</span><span>Cola (2)</span><span>Reglas</span></div>
+      <div style="font-weight:600;font-size:12.5px">Reporte por métrica: orden</div>
+      <div class="m"><span class="chip">epics#369</span><span class="chip lab">QA: alejandro.perez</span></div>
+      <div class="lbl">Acciones al entrar en «QA mío»</div>
+      <div class="qi"><i class="dot ok"></i> Bot plan de pruebas <span class="sp"></span><span style="color:var(--mut)">12:41</span></div>
+      <div class="lbl">Siguiente</div>
+      <div class="qi"><i class="dot wait"></i> Aviso empleados… · puesto 1</div>
+      <div class="m"><span class="btn">Abrir plan</span><span class="btn">Reejecutar</span><span class="btn">GitLab ↗</span></div>
+    </div>
+  </div>
+  <div class="note">Cola y detalle siempre visibles sin salir del tablero; el panel resta ~240 px al tablero.</div>
+</div></div></div>
+</div>
+
+<div class="section">
+<div class="mockup" data-choice="c">
+<div class="mockup-header">C · Lista por secciones (como la vista lista de Todoist) con interruptor Lista | Tablero</div>
+<div class="mockup-body"><div class="ob">
+  <div class="bar"><h4>Tablero</h4><span class="chip lab">GitLab · epics</span><span class="sp"></span><span class="btn pri">Lista</span><span class="btn">Tablero</span><span class="btn">+ Tarea</span></div>
+  <div class="sec"><div class="sh"><b>En curso</b><span class="n chip">1</span><span class="sp"></span><span class="chip bot">⚡ pre-subida</span></div>
+    <div class="row"><i class="ck"></i><span class="t">Logos Vital365 en emails</span><span class="chip">!1002</span><span class="chip run"><i class="dot run"></i> revisando…</span></div></div>
+  <div class="sec"><div class="sh"><b>QA mío</b><span class="n chip">2</span><span class="sp"></span><span class="chip bot">⚡ plan de pruebas</span></div>
+    <div class="row"><i class="ck"></i><span class="t">Reporte por métrica: orden</span><span class="chip">epics#369</span><span class="chip ok"><i class="dot ok"></i> plan listo</span></div>
+    <div class="row"><i class="ck"></i><span class="t">Aviso empleados inactivos</span><span class="chip">epics#303</span><span class="chip bot"><i class="dot wait"></i> en cola · 1</span></div></div>
+  <div class="sec"><div class="sh"><b>Hecho</b><span class="n chip">4</span><span class="sp"></span><span class="chip bot">⚡ cerrar issue</span></div>
+    <div class="row"><i class="ck" style="background:var(--ok);border-color:var(--ok)"></i><span class="t" style="color:var(--mut);text-decoration:line-through">Fix traducción Mx</span><span class="chip">!1018</span></div></div>
+  <div class="note">Aguanta decenas de tareas sin scroll horizontal, pero se pierde la sensación de «mover» tarjetas entre columnas.</div>
+</div></div></div>
+</div>
+
+</body></html>

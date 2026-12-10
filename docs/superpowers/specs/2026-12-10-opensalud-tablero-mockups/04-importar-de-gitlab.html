@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup del tablero</title>
+<style>
+body{margin:0;padding:24px;background:#0d0e12;color:#e6e8ee;font:14px/1.5 system-ui,sans-serif}
+h2{margin:0 0 4px;font-size:20px}.subtitle{margin:0 0 18px;color:#8b90a0}
+.section{margin-bottom:22px}
+.mockup{border:1px solid #2f323e;border-radius:12px;overflow:hidden;background:#101116}
+.mockup-header{padding:8px 14px;background:#1b1d24;border-bottom:1px solid #2f323e;font-weight:600;font-size:13px}
+.mockup-body{padding:12px}
+.mockup[data-choice="a"],.mockup[data-choice="ok"]{outline:2px solid #7c8cff}
+.mockup[data-choice="a"] .mockup-header:after,.mockup[data-choice="ok"] .mockup-header:after{content:"  ✔ elegida";color:#4ade80;font-weight:500}
+</style></head><body>
+<style>
+.ob{--bg:#14151a;--col:#1b1d24;--card:#23252f;--line:#2f323e;--tx:#e6e8ee;--mut:#8b90a0;--acc:#7c8cff;--bot:#f5b84b;--ok:#4ade80;--run:#60a5fa;font:12px/1.4 system-ui,sans-serif;color:var(--tx);background:var(--bg);border-radius:10px;padding:12px}
+.ob *{box-sizing:border-box}
+.ob .sp{flex:1}
+.ob .chip{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:999px;background:#2a2d38;color:var(--mut);font-size:10.5px;white-space:nowrap}
+.ob .chip.bot{background:rgba(245,184,75,.14);color:var(--bot)}
+.ob .chip.ok{background:rgba(74,222,128,.13);color:var(--ok)}
+.ob .chip.lab{background:rgba(124,140,255,.15);color:#a9b3ff}
+.ob .chip.src{background:rgba(96,165,250,.14);color:var(--run)}
+.ob .btn{border:1px solid var(--line);color:var(--tx);padding:3px 9px;border-radius:6px;font-size:11px;white-space:nowrap;display:inline-block}
+.ob .btn.pri{background:var(--acc);border-color:var(--acc);color:#0d0e14;font-weight:600}
+.ob .dd{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:2px 8px;font-size:11.5px;color:var(--tx)}
+.ob .dd:after{content:"▾";color:var(--mut);font-size:9px}
+.ob .modal{background:var(--col);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:9px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.ob .pt{display:flex;align-items:center;gap:8px;font-weight:600;font-size:13px}
+.ob .inp{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 9px;color:var(--mut);font-size:11.5px}
+.ob .f{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.ob .row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:7px;background:var(--card);border:1px solid var(--line)}
+.ob .row.on{border-color:var(--acc)}
+.ob .row.used{opacity:.5}
+.ob .cb{width:13px;height:13px;border:1.5px solid var(--mut);border-radius:3px;flex:none}
+.ob .cb.on{background:var(--acc);border-color:var(--acc)}
+.ob .row .t{flex:1;font-size:12px}
+.ob .lbl{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.ob .stage{display:flex;gap:10px;align-items:flex-start}
+.ob .col{width:170px;flex:none;background:var(--col);border:2px solid var(--acc);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.ob .col.dim{border:1px solid var(--line);opacity:.45}
+.ob .ch{display:flex;align-items:center;gap:6px}
+.ob .ch b{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.ob .n{font-size:10.5px;background:var(--bg);border-radius:99px;padding:0 6px;color:var(--mut)}
+.ob .rule{border:1px dashed rgba(245,184,75,.5);border-radius:7px;padding:4px 7px;color:var(--bot);font-size:10.5px;background:rgba(245,184,75,.06)}
+.ob .k{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 8px;font-size:12px}
+.ob .tg{width:24px;height:13px;border-radius:99px;background:var(--ok);position:relative;flex:none}
+.ob .tg:after{content:"";position:absolute;right:2px;top:2px;width:9px;height:9px;border-radius:50%;background:#0d0e14}
+.ob .note{color:var(--mut);font-size:10.5px;margin-top:8px}
+</style>
+
+<h2>¿Cómo entran las tareas de GitLab al tablero?</h2>
+<p class="subtitle">A es elegir a mano lo que quieres ver. B deja que una columna se llene sola con una consulta de GitLab: así «te asignan QA: alejandro.perez» pone la tarjeta en «QA mío» y dispara el bot sin cron. Pulsa la que prefieras (o ambas).</p>
+
+<div class="section">
+<div class="mockup" data-choice="a">
+<div class="mockup-header">A · Importar a mano: buscador con casillas y columna destino</div>
+<div class="mockup-body"><div class="ob">
+  <div class="modal" style="max-width:640px">
+    <div class="pt">Importar de GitLab <span class="sp"></span><span style="color:var(--mut)">✕</span></div>
+    <div class="inp">🔍 Buscar por título o número…</div>
+    <div class="f"><span class="dd">Proyecto: epics</span><span class="dd">Etiqueta: cualquiera</span><span class="dd">Asignado: yo</span><span class="dd">Abiertas</span></div>
+    <div class="row on"><i class="cb on"></i><span class="t">Alcance por sucursal: filtro en resumen</span><span class="chip">epics#389</span><span class="chip lab">companies</span></div>
+    <div class="row on"><i class="cb on"></i><span class="t">PDF informe: pie de página</span><span class="chip">epics#397</span><span class="chip lab">api</span></div>
+    <div class="row"><i class="cb"></i><span class="t">Entornos efímeros: pool Fargate</span><span class="chip">epics#400</span></div>
+    <div class="row used"><i class="cb"></i><span class="t">Reporte por métrica: orden</span><span class="chip">epics#369</span><span class="chip ok">ya en el tablero</span></div>
+    <div class="f"><span class="lbl">2 seleccionadas →</span><span class="dd">Columna: Entrada</span><span class="sp"></span><span class="btn">Cancelar</span><span class="btn pri">Importar 2</span></div>
+  </div>
+  <div class="note">Control total y nada aparece sin que lo pidas. Pero cada tarea nueva hay que traerla tú.</div>
+</div></div></div>
+</div>
+
+<div class="section">
+<div class="mockup" data-choice="b">
+<div class="mockup-header">B · Columna con fuente automática: se llena sola con una consulta de GitLab (y la regla del bot hace el resto)</div>
+<div class="mockup-body"><div class="ob">
+  <div class="stage">
+    <div class="col dim"><div class="ch"><b>En curso</b><span class="n">1</span></div><div class="k">Logos Vital365…</div></div>
+    <div class="col"><div class="ch"><b>QA mío</b><span class="n">2</span><span class="sp"></span><span class="chip src">⇄ GitLab</span><span class="chip bot">⚡ 1</span></div><div class="rule">Al entrar → bot plan de pruebas</div><div class="k">Reporte por métrica…</div><div class="k">Aviso empleados…</div></div>
+    <div class="modal" style="flex:1">
+      <div class="pt">Fuente de «QA mío» <span class="sp"></span><i class="tg"></i></div>
+      <div class="lbl">Se llena con las tareas de GitLab que…</div>
+      <div class="f"><span class="dd">epics (proyecto 62)</span><span class="chip">están abiertas</span><span class="chip lab">tienen QA: alejandro.perez</span><span class="chip">+ filtro</span></div>
+      <div class="f"><span class="lbl">Revisar</span><span class="dd">cada 5 min</span><span class="chip">solo con la app abierta</span></div>
+      <div class="f"><i class="cb on"></i> Quitar la tarjeta de la columna cuando deje de cumplir</div>
+      <div class="lbl">Ahora mismo cumplen (2)</div>
+      <div class="row"><span class="t">Reporte por métrica: orden</span><span class="chip">epics#369</span></div>
+      <div class="row"><span class="t">Aviso empleados inactivos</span><span class="chip">epics#303</span></div>
+      <div class="f"><span class="sp"></span><span class="btn">Cancelar</span><span class="btn pri">Guardar</span></div>
+    </div>
+  </div>
+  <div class="note">Sustituye al cron del bot de plan de pruebas: la etiqueta mueve la tarjeta y la regla lanza el bot. En fase 1 la tarjeta se queda donde la dejas aunque cambie la etiqueta, salvo que marques la casilla.</div>
+</div></div></div>
+</div>
+
+</body></html>

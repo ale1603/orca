@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup del tablero</title>
+<style>
+body{margin:0;padding:24px;background:#0d0e12;color:#e6e8ee;font:14px/1.5 system-ui,sans-serif}
+h2{margin:0 0 4px;font-size:20px}.subtitle{margin:0 0 18px;color:#8b90a0}
+.section{margin-bottom:22px}
+.mockup{border:1px solid #2f323e;border-radius:12px;overflow:hidden;background:#101116}
+.mockup-header{padding:8px 14px;background:#1b1d24;border-bottom:1px solid #2f323e;font-weight:600;font-size:13px}
+.mockup-body{padding:12px}
+.mockup[data-choice="a"],.mockup[data-choice="ok"]{outline:2px solid #7c8cff}
+.mockup[data-choice="a"] .mockup-header:after,.mockup[data-choice="ok"] .mockup-header:after{content:"  ✔ elegida";color:#4ade80;font-weight:500}
+</style></head><body>
+<style>
+.ob{--bg:#14151a;--col:#1b1d24;--card:#23252f;--line:#2f323e;--tx:#e6e8ee;--mut:#8b90a0;--acc:#7c8cff;--bot:#f5b84b;--ok:#4ade80;--run:#60a5fa;--err:#f87171;font:12px/1.4 system-ui,sans-serif;color:var(--tx);background:var(--bg);border-radius:10px;padding:12px}
+.ob *{box-sizing:border-box}
+.ob .sp{flex:1}
+.ob .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--col);border:1px solid var(--line);border-radius:10px;padding:8px}
+.ob .chip{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:999px;background:#2a2d38;color:var(--mut);font-size:10.5px;white-space:nowrap}
+.ob .chip.bot{background:rgba(245,184,75,.14);color:var(--bot)}
+.ob .chip.ok{background:rgba(74,222,128,.13);color:var(--ok)}
+.ob .chip.run{background:rgba(96,165,250,.14);color:var(--run)}
+.ob .chip.err{background:rgba(248,113,113,.14);color:var(--err)}
+.ob .chip.lab{background:rgba(124,140,255,.15);color:#a9b3ff}
+.ob .k{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:5px;position:relative;overflow:hidden}
+.ob .k .t{font-size:12px;font-weight:500}
+.ob .m{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.ob .dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--mut);flex:none}
+.ob .dot.ok{background:var(--ok)}.ob .dot.run{background:var(--run);animation:p 1.2s infinite}.ob .dot.wait{background:var(--bot)}.ob .dot.err{background:var(--err)}
+@keyframes p{50%{opacity:.3}}
+.ob .st{display:flex;align-items:center;gap:5px;font-size:10.5px;color:var(--mut)}
+.ob .tag{font-size:9.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:8px 0 4px}
+/* rica */
+.ob .r{padding-left:11px}
+.ob .r:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--line)}
+.ob .r.ok:before{background:var(--ok)}.ob .r.run:before{background:var(--run)}.ob .r.wait:before{background:var(--bot)}.ob .r.err:before{background:var(--err)}
+.ob .r .hd{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--mut)}
+.ob .av{width:16px;height:16px;border-radius:50%;background:var(--acc);color:#0d0e14;font-size:9px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.ob .bar{height:3px;border-radius:2px;background:var(--line);overflow:hidden}
+.ob .bar i{display:block;height:100%;width:40%;background:var(--run);animation:s 1.6s infinite ease-in-out}
+@keyframes s{0%{margin-left:-40%}100%{margin-left:100%}}
+.ob .ft{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line);padding-top:5px;font-size:10.5px;color:var(--mut)}
+.ob .lk{color:var(--acc)}
+.ob .note{color:var(--mut);font-size:10.5px;margin-top:8px}
+</style>
+
+<h2>¿Cuánta información lleva cada tarjeta?</h2>
+<p class="subtitle">Los 6 estados que puede tener una tarjeta con bot: sin bot · en cola · ejecutando · listo · error · te necesita. Pulsa la densidad que prefieras.</p>
+
+<div class="section">
+<div class="mockup" data-choice="a">
+<div class="mockup-header">A · Compacta: título, 1–2 chips y una línea de estado (cabe mucho en pantalla)</div>
+<div class="mockup-body"><div class="ob">
+  <div class="grid">
+    <div class="k"><span class="t">Alcance por sucursal</span><div class="m"><span class="chip">epics#389</span><span class="chip lab">companies</span></div></div>
+    <div class="k"><span class="t">Aviso empleados inactivos</span><div class="m"><span class="chip">epics#303</span></div><div class="st"><i class="dot wait"></i> en cola · puesto 2</div></div>
+    <div class="k"><span class="t">Logos Vital365 en emails</span><div class="m"><span class="chip">!1002</span></div><div class="st"><i class="dot run"></i> pre-subida · 1 min</div></div>
+    <div class="k"><span class="t">Reporte por métrica</span><div class="m"><span class="chip">epics#369</span></div><div class="st"><i class="dot ok"></i> plan listo · abrir</div></div>
+    <div class="k"><span class="t">PDF informe: pie</span><div class="m"><span class="chip">epics#397</span></div><div class="st"><i class="dot err"></i> falló: sin VPN · reintentar</div></div>
+    <div class="k"><span class="t">Entornos efímeros</span><div class="m"><span class="chip">epics#400</span></div><div class="st"><i class="dot wait"></i> te necesita: decidir</div></div>
+  </div>
+  <div class="note">Se escanea de un vistazo. El estado va en texto pequeño: hay que leer para distinguir un error de un «listo».</div>
+</div></div></div>
+</div>
+
+<div class="section">
+<div class="mockup" data-choice="b">
+<div class="mockup-header">B · Rica: barra de color por estado, MR y pipeline, avatar y pie con acción rápida</div>
+<div class="mockup-body"><div class="ob">
+  <div class="grid">
+    <div class="k r"><div class="hd">epics#389 <span class="sp"></span><span class="av">AP</span></div><span class="t">Alcance por sucursal: filtro en resumen</span><div class="m"><span class="chip lab">companies</span><span class="chip">💬 3</span></div></div>
+    <div class="k r wait"><div class="hd">epics#303 <span class="sp"></span><span class="av">AP</span></div><span class="t">Aviso empleados inactivos</span><div class="m"><span class="chip lab">api</span></div><div class="ft"><i class="dot wait"></i> En cola · puesto 2 <span class="sp"></span>Quitar</div></div>
+    <div class="k r run"><div class="hd">!1002 · launcher <span class="sp"></span><span class="chip ok">pipeline ✓</span></div><span class="t">Logos Vital365 en emails</span><div class="bar"><i></i></div><div class="ft"><i class="dot run"></i> Pre-subida revisando… 1:12 <span class="sp"></span><span class="lk">Ver</span></div></div>
+    <div class="k r ok"><div class="hd">epics#369 <span class="sp"></span><span class="av">AP</span></div><span class="t">Reporte por métrica: orden</span><div class="m"><span class="chip lab">QA: alejandro.perez</span></div><div class="ft"><i class="dot ok"></i> Plan de pruebas listo <span class="sp"></span><span class="lk">Abrir plan ↗</span></div></div>
+    <div class="k r err"><div class="hd">epics#397 <span class="sp"></span><span class="av">AP</span></div><span class="t">PDF informe: pie de página</span><div class="ft"><i class="dot err"></i> Falló: sin VPN <span class="sp"></span><span class="lk">Reintentar</span></div></div>
+    <div class="k r wait"><div class="hd">epics#400 <span class="sp"></span><span class="chip bot">te necesita</span></div><span class="t">Entornos efímeros: pool Fargate</span><div class="ft"><i class="dot wait"></i> El bot pregunta algo <span class="sp"></span><span class="lk">Responder</span></div></div>
+  </div>
+  <div class="note">El estado se ve por color antes de leer nada y la acción está a mano. Ocupa más alto: caben menos tarjetas por columna.</div>
+</div></div></div>
+</div>
+
+</body></html>

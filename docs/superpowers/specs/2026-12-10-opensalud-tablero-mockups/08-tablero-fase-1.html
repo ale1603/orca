@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup del tablero</title>
+<style>
+body{margin:0;padding:24px;background:#0d0e12;color:#e6e8ee;font:14px/1.5 system-ui,sans-serif}
+h2{margin:0 0 4px;font-size:20px}.subtitle{margin:0 0 18px;color:#8b90a0}
+.section{margin-bottom:22px}
+.mockup{border:1px solid #2f323e;border-radius:12px;overflow:hidden;background:#101116}
+.mockup-header{padding:8px 14px;background:#1b1d24;border-bottom:1px solid #2f323e;font-weight:600;font-size:13px}
+.mockup-body{padding:12px}
+.mockup[data-choice="a"],.mockup[data-choice="ok"]{outline:2px solid #7c8cff}
+.mockup[data-choice="a"] .mockup-header:after,.mockup[data-choice="ok"] .mockup-header:after{content:"  ✔ elegida";color:#4ade80;font-weight:500}
+</style></head><body>
+<style>
+.ob{--bg:#14151a;--col:#1b1d24;--card:#23252f;--line:#2f323e;--tx:#e6e8ee;--mut:#8b90a0;--acc:#7c8cff;--bot:#f5b84b;--ok:#4ade80;--run:#60a5fa;--err:#f87171;font:12px/1.4 system-ui,sans-serif;color:var(--tx);background:var(--bg);border-radius:10px;padding:14px}
+.ob *{box-sizing:border-box}
+.ob .sp{flex:1}
+.ob .chip{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:999px;background:#2a2d38;color:var(--mut);font-size:10.5px;white-space:nowrap}
+.ob .chip.bot{background:rgba(245,184,75,.14);color:var(--bot)}
+.ob .chip.run{background:rgba(96,165,250,.14);color:var(--run)}
+.ob .chip.lab{background:rgba(124,140,255,.15);color:#a9b3ff}
+.ob .btn{border:1px solid var(--line);color:var(--tx);padding:3px 9px;border-radius:6px;font-size:11px;white-space:nowrap;display:inline-block}
+.ob .btn.pri{background:var(--acc);border-color:var(--acc);color:#0d0e14;font-weight:600}
+.ob .bar{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.ob .bar h4{margin:0;font-size:15px;color:var(--tx)}
+.ob .cols{display:flex;gap:8px;overflow-x:auto;align-items:flex-start}
+.ob .col{flex:1;min-width:172px;background:var(--col);border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.ob .ch{display:flex;align-items:center;gap:6px}
+.ob .ch b{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.ob .n{font-size:10.5px;background:var(--bg);border-radius:99px;padding:0 6px;color:var(--mut)}
+.ob .rule{border:1px dashed rgba(245,184,75,.5);border-radius:7px;padding:4px 7px;color:var(--bot);font-size:10.5px;background:rgba(245,184,75,.06)}
+.ob .k{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:5px}
+.ob .k .t{font-size:12px;font-weight:500}
+.ob .m{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.ob .dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--mut);flex:none}
+.ob .dot.ok{background:var(--ok)}.ob .dot.run{background:var(--run);animation:p 1.2s infinite}.ob .dot.wait{background:var(--bot)}.ob .dot.err{background:var(--err)}
+@keyframes p{50%{opacity:.3}}
+.ob .st{display:flex;align-items:center;gap:5px;font-size:10.5px;color:var(--mut)}
+.ob .add{color:var(--mut);font-size:11px;padding:2px 4px}
+.ob .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;color:var(--mut);font-size:10.5px}
+</style>
+
+<h2>Así quedaría la fase 1 con todo lo que has elegido</h2>
+<p class="subtitle">Kanban con reglas en la cabecera, tarjeta compacta, importación a mano y cola en el chip superior. Datos de ejemplo. ¿Te cuadra o cambiarías algo antes de pasar al diseño técnico?</p>
+
+<div class="mockup" data-choice="ok">
+<div class="mockup-header">Tablero · fase 1 (local, sin escribir en GitLab)</div>
+<div class="mockup-body"><div class="ob">
+  <div class="bar"><h4>Tablero</h4><span class="chip">12 tarjetas</span><span class="sp"></span><span class="chip run" style="outline:1px solid var(--run)"><i class="dot run"></i> 1 en marcha</span><span class="chip bot">2 en cola</span><span class="btn">Importar de GitLab</span><span class="btn pri">+ Tarea</span></div>
+  <div class="cols">
+    <div class="col"><div class="ch"><b>Entrada</b><span class="n">3</span></div>
+      <div class="k"><span class="t">Alcance por sucursal: filtro en resumen</span><div class="m"><span class="chip">epics#389</span><span class="chip lab">companies</span></div></div>
+      <div class="k"><span class="t">PDF informe: pie de página</span><div class="m"><span class="chip">epics#397</span></div><div class="st"><i class="dot err"></i> falló: sin VPN · reintentar</div></div>
+      <div class="k"><span class="t">Entornos efímeros: pool Fargate</span><div class="m"><span class="chip">epics#400</span></div><div class="st"><i class="dot wait"></i> te necesita: decidir</div></div>
+      <div class="add">+ Añadir</div></div>
+    <div class="col"><div class="ch"><b>Por hacer</b><span class="n">2</span></div>
+      <div class="k"><span class="t">Nuevos logos en landing</span><div class="m"><span class="chip">!1004</span></div></div>
+      <div class="k"><span class="t">Revisar matriz de datos</span><div class="m"><span class="chip">epics#389</span></div></div>
+      <div class="add">+ Añadir</div></div>
+    <div class="col"><div class="ch"><b>En curso</b><span class="n">1</span><span class="sp"></span><span class="chip bot">⚡ 1</span></div>
+      <div class="rule">Al entrar → bot pre-subida</div>
+      <div class="k"><span class="t">Logos Vital365 en emails</span><div class="m"><span class="chip">!1002</span><span class="chip lab">launcher</span></div><div class="st"><i class="dot run"></i> pre-subida · 1:12</div></div></div>
+    <div class="col"><div class="ch"><b>QA mío</b><span class="n">2</span><span class="sp"></span><span class="chip bot">⚡ 1</span></div>
+      <div class="rule">Al entrar → bot plan de pruebas</div>
+      <div class="k"><span class="t">Reporte por métrica: orden</span><div class="m"><span class="chip">epics#369</span></div><div class="st"><i class="dot ok"></i> plan listo · abrir</div></div>
+      <div class="k"><span class="t">Aviso empleados inactivos</span><div class="m"><span class="chip">epics#303</span></div><div class="st"><i class="dot wait"></i> en cola · puesto 1</div></div></div>
+    <div class="col"><div class="ch"><b>Hecho</b><span class="n">4</span></div>
+      <div class="k"><span class="t">Fix traducción Mx</span><div class="m"><span class="chip">!1018</span></div></div>
+      <div class="k"><span class="t">Logos luto hotfix</span><div class="m"><span class="chip">!995</span></div></div></div>
+  </div>
+  <div class="legend"><span>⚡ = reglas de la columna (clic para editar)</span><span>Arrastrar una tarjeta a una columna con ⚡ encola su bot</span><span>Fase 2: cerrar issue, cambiar etiquetas, comentar y reflejar la columna en GitLab</span></div>
+</div></div></div>
+
+</body></html>
